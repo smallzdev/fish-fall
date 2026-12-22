@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://cu05lklagfbpj"]
+
+[ext_resource type="Texture2D" uid="uid://btmgh2km17a6y" path="res://assets/images/fishfallbackground.png" id="1_2o76q"]
+[ext_resource type="Script" uid="uid://b7eqpv6bbc577" path="res://scripts/main_menu.gd" id="1_6bivr"]
+[ext_resource type="FontFile" uid="uid://f53co51skguy" path="res://assets/other/Squiggle-Script-Regular.ttf" id="2_2o76q"]
+[ext_resource type="Theme" uid="uid://b6qm3xmejuplv" path="res://assets/other/default.tres" id="3_2o76q"]
+
+[node name="Node2D" type="Node2D" unique_id=987757793]
+script = ExtResource("1_6bivr")
+
+[node name="background" type="TextureRect" parent="." unique_id=950503080]
+offset_right = 1920.0
+offset_bottom = 1080.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_2o76q")
+
+[node name="fishfallText" type="Control" parent="." unique_id=1779601313]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="F" type="Label" parent="fishfallText" unique_id=92459680]
+layout_mode = 0
+offset_left = 270.0
+offset_top = 1.0
+offset_right = 335.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(0, 0, 0.88235295, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "F"
+
+[node name="I" type="Label" parent="fishfallText" unique_id=1099913901]
+layout_mode = 0
+offset_left = 345.0
+offset_top = 28.0
+offset_right = 410.0
+offset_bottom = 172.0
+theme_override_colors/font_color = Color(0, 0.58948255, 0, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "I"
+
+[node name="S" type="Label" parent="fishfallText" unique_id=430233627]
+layout_mode = 0
+offset_left = 429.0
+offset_top = 7.0
+offset_right = 494.0
+offset_bottom = 151.0
+theme_override_colors/font_color = Color(0.96862745, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "S"
+
+[node name="H" type="Label" parent="fishfallText" unique_id=655867297]
+layout_mode = 0
+offset_left = 515.0
+offset_top = 29.0
+offset_right = 589.0
+offset_bottom = 173.0
+theme_override_colors/font_color = Color(1, 0.73333335, 0, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "H"
+
+[node name="F2" type="Label" parent="fishfallText" unique_id=1972764278]
+layout_mode = 0
+offset_left = 623.0
+offset_right = 697.0
+offset_bottom = 144.0
+theme_override_colors/font_color = Color(0.9490196, 0, 1, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "F"
+
+[node name="A" type="Label" parent="fishfallText" unique_id=156062194]
+layout_mode = 0
+offset_left = 702.0
+offset_top = 16.0
+offset_right = 783.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(1, 0.38431373, 0, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "A"
+
+[node name="L" type="Label" parent="fishfallText" unique_id=150550415]
+layout_mode = 0
+offset_left = 773.0
+offset_top = -5.0
+offset_right = 854.0
+offset_bottom = 139.0
+theme_override_colors/font_color = Color(0.40392157, 0.38431373, 0.96862745, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "L"
+
+[node name="L2" type="Label" parent="fishfallText" unique_id=1018561081]
+layout_mode = 0
+offset_left = 845.0
+offset_top = 26.0
+offset_right = 926.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(2.7915835e-06, 0.5751183, 0.8199767, 1)
+theme_override_fonts/font = ExtResource("2_2o76q")
+theme_override_font_sizes/font_size = 146
+text = "L"
+
+[node name="playButton" type="Button" parent="." unique_id=188904751]
+offset_left = 441.0
+offset_top = 200.0
+offset_right = 715.0
+offset_bottom = 258.0
+theme = ExtResource("3_2o76q")
+text = "Play"
+
+[node name="settingsButton" type="Button" parent="." unique_id=840747014]
+offset_left = 441.0
+offset_top = 289.0
+offset_right = 715.0
+offset_bottom = 347.0
+theme = ExtResource("3_2o76q")
+text = "Settings"
+
+[node name="creditsButton" type="Button" parent="." unique_id=874228945]
+offset_left = 441.0
+offset_top = 382.0
+offset_right = 715.0
+offset_bottom = 440.0
+theme = ExtResource("3_2o76q")
+text = "Credits"
+
+[connection signal="pressed" from="playButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="settingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="creditsButton" to="." method="_on_credits_button_pressed"]
