@@ -1,3 +1,73 @@
 [gd_scene format=3 uid="uid://b3pudrs1tsyx7"]
 
+[ext_resource type="Texture2D" uid="uid://btmgh2km17a6y" path="res://assets/images/fishfallbackground.png" id="1_del6v"]
+[ext_resource type="Script" uid="uid://m1rur57toxja" path="res://scripts/settings.gd" id="1_swl1s"]
+[ext_resource type="FontFile" uid="uid://f53co51skguy" path="res://assets/other/Squiggle-Script-Regular.ttf" id="2_erjg3"]
+[ext_resource type="Theme" uid="uid://b6qm3xmejuplv" path="res://assets/other/default.tres" id="3_e7wif"]
+[ext_resource type="Script" uid="uid://tuug817hine5" path="res://scripts/back_button.gd" id="4_g2810"]
+
 [node name="Node2D" type="Node2D" unique_id=1160005839]
+script = ExtResource("1_swl1s")
+
+[node name="background" type="TextureRect" parent="." unique_id=6359957]
+offset_right = 1920.0
+offset_bottom = 1080.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_del6v")
+
+[node name="Label" type="Label" parent="." unique_id=633742626]
+offset_right = 1154.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_erjg3")
+theme_override_font_sizes/font_size = 68
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="backButton" type="Button" parent="." unique_id=338664724]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 141.0
+offset_bottom = 68.0
+theme = ExtResource("3_e7wif")
+text = "Back"
+script = ExtResource("4_g2810")
+
+[node name="visualModeButton" type="Button" parent="." unique_id=775033904]
+offset_left = 237.0
+offset_top = 131.0
+offset_right = 511.0
+offset_bottom = 189.0
+theme = ExtResource("3_e7wif")
+text = "Visual"
+
+[node name="audioModeButton" type="Button" parent="." unique_id=1795761869]
+offset_left = 541.0
+offset_top = 131.0
+offset_right = 815.0
+offset_bottom = 189.0
+theme = ExtResource("3_e7wif")
+text = "Audio"
+
+[node name="bothModeButton" type="Button" parent="." unique_id=2023727685]
+offset_left = 845.0
+offset_top = 131.0
+offset_right = 1119.0
+offset_bottom = 189.0
+theme = ExtResource("3_e7wif")
+text = "Both"
+
+[node name="Label2" type="Label" parent="." unique_id=184591532]
+offset_left = 14.0
+offset_top = 142.0
+offset_right = 242.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_erjg3")
+theme_override_font_sizes/font_size = 36
+text = "Rhythm Display:"
+
+[connection signal="pressed" from="backButton" to="backButton" method="_on_pressed"]
+[connection signal="pressed" from="visualModeButton" to="." method="_on_visual_mode_button_pressed"]
+[connection signal="pressed" from="audioModeButton" to="." method="_on_audio_mode_button_pressed"]
+[connection signal="pressed" from="bothModeButton" to="." method="_on_both_mode_button_pressed"]

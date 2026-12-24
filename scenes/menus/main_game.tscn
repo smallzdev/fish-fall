@@ -1,3 +1,291 @@
 [gd_scene format=3 uid="uid://ba4ii568vjtjk"]
 
+[ext_resource type="Script" uid="uid://c1ur84ketw4k2" path="res://scripts/main_game.gd" id="1_jrelu"]
+[ext_resource type="Texture2D" uid="uid://btmgh2km17a6y" path="res://assets/images/fishfallbackground.png" id="1_k7bwd"]
+[ext_resource type="Theme" uid="uid://b6qm3xmejuplv" path="res://assets/other/default.tres" id="2_cnsl8"]
+[ext_resource type="Script" uid="uid://tuug817hine5" path="res://scripts/back_button.gd" id="3_jrelu"]
+[ext_resource type="FontFile" uid="uid://f53co51skguy" path="res://assets/other/Squiggle-Script-Regular.ttf" id="5_ofu2t"]
+[ext_resource type="Texture2D" uid="uid://cexfaeab80oqc" path="res://assets/fishes/goldfish-radioactive.png" id="6_5swvr"]
+[ext_resource type="Texture2D" uid="uid://bwuckjmb57d4q" path="res://assets/images/rarity backgrounds/common.png" id="6_iwt2b"]
+[ext_resource type="Texture2D" uid="uid://b2wucbrb434a4" path="res://assets/images/rarity backgrounds/1.png" id="7_lpe2v"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_imvie"]
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ng0o5"]
+bg_color = Color(0.38349795, 0.658331, 0.9833887, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2o76q"]
+bg_color = Color(0.28955987, 0.6088522, 0.9725829, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6bivr"]
+bg_color = Color(0.45881897, 0.69943786, 0.98827666, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ofu2t"]
+bg_color = Color(0.19150597, 0.6142899, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 8
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="Theme" id="Theme_jrelu"]
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/font_sizes/font_size = 52
+Button/fonts/font = ExtResource("5_ofu2t")
+Button/styles/disabled = SubResource("StyleBoxFlat_imvie")
+Button/styles/hover = SubResource("StyleBoxFlat_ng0o5")
+Button/styles/normal = SubResource("StyleBoxFlat_2o76q")
+Button/styles/pressed = SubResource("StyleBoxFlat_6bivr")
+Panel/styles/panel = SubResource("StyleBoxFlat_ofu2t")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2xg65"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_iwt2b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lpe2v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_15psp"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"Common",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Extreme",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Legendary",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Mythical",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_5swvr")
+}],
+"loop": 1,
+"name": &"Radioactive",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Rare",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Secret",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Uber Rare",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Uncommon",
+"speed": 5.0
+}]
+
 [node name="Node2D" type="Node2D" unique_id=1788432897]
+script = ExtResource("1_jrelu")
+
+[node name="background" type="TextureRect" parent="." unique_id=1972393419]
+offset_right = 1920.0
+offset_bottom = 1080.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_k7bwd")
+
+[node name="backButton" type="Button" parent="." unique_id=671814765]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 141.0
+offset_bottom = 68.0
+theme = ExtResource("2_cnsl8")
+text = "Back"
+script = ExtResource("3_jrelu")
+
+[node name="fishButton" type="Button" parent="." unique_id=952077348]
+offset_left = 467.0
+offset_top = 465.0
+offset_right = 698.0
+offset_bottom = 523.0
+theme = ExtResource("2_cnsl8")
+text = "Fish"
+
+[node name="inventoryButton" type="Button" parent="." unique_id=697764648]
+offset_left = 730.0
+offset_top = 465.0
+offset_right = 961.0
+offset_bottom = 523.0
+theme = ExtResource("2_cnsl8")
+text = "Inventory"
+
+[node name="upgradesButton" type="Button" parent="." unique_id=2014067001]
+offset_left = 204.0
+offset_top = 465.0
+offset_right = 435.0
+offset_bottom = 523.0
+theme = ExtResource("2_cnsl8")
+text = "Upgrades"
+
+[node name="upgradesPannel" type="Panel" parent="." unique_id=264773472]
+visible = false
+offset_left = 33.0
+offset_top = 46.0
+offset_right = 1119.0
+offset_bottom = 592.0
+theme = SubResource("Theme_jrelu")
+
+[node name="pannelTitleLabel" type="Label" parent="upgradesPannel" unique_id=1827558603]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 1080.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 68
+text = "Upgrades"
+horizontal_alignment = 1
+
+[node name="inventoryPannel" type="Panel" parent="." unique_id=799638060]
+visible = false
+offset_left = 33.0
+offset_top = 46.0
+offset_right = 1119.0
+offset_bottom = 592.0
+theme = SubResource("Theme_jrelu")
+
+[node name="pannelTitleLabel" type="Label" parent="inventoryPannel" unique_id=1035211055]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 1080.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 68
+text = "Inventory"
+horizontal_alignment = 1
+
+[node name="fishPannel" type="Panel" parent="." unique_id=661250526]
+offset_left = 33.0
+offset_top = 46.0
+offset_right = 1119.0
+offset_bottom = 592.0
+theme = SubResource("Theme_jrelu")
+
+[node name="pannelTitleLabel" type="Label" parent="fishPannel" unique_id=1767661525]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 1080.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 68
+text = "Fishing..."
+horizontal_alignment = 1
+
+[node name="fishCaught" type="Panel" parent="." unique_id=577986279]
+offset_left = 226.0
+offset_top = 125.0
+offset_right = 910.0
+offset_bottom = 541.0
+theme = SubResource("Theme_jrelu")
+
+[node name="pannelTitleLabel" type="Label" parent="fishCaught" unique_id=213981098]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 681.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 68
+text = "CAUGHT!"
+horizontal_alignment = 1
+
+[node name="fishBackgroundSprite" type="AnimatedSprite2D" parent="fishCaught" unique_id=2021056469]
+unique_name_in_owner = true
+position = Vector2(339, 194)
+sprite_frames = SubResource("SpriteFrames_2xg65")
+
+[node name="fishSprite" type="AnimatedSprite2D" parent="fishCaught/fishBackgroundSprite" unique_id=1482636635]
+unique_name_in_owner = true
+position = Vector2(-1, -2)
+sprite_frames = SubResource("SpriteFrames_15psp")
+animation = &"Radioactive"
+
+[node name="rarityLabel" type="Label" parent="fishCaught" unique_id=846927916]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 275.0
+offset_top = 318.0
+offset_right = 408.0
+offset_bottom = 376.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 58
+text = "Error"
+
+[connection signal="pressed" from="backButton" to="backButton" method="_on_pressed"]
+[connection signal="pressed" from="fishButton" to="." method="_on_fish_button_pressed"]
+[connection signal="pressed" from="inventoryButton" to="." method="_on_fish_button_pressed"]
+[connection signal="pressed" from="upgradesButton" to="." method="_on_fish_button_pressed"]

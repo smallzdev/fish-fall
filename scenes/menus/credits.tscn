@@ -1,3 +1,78 @@
 [gd_scene format=3 uid="uid://c31lm64r10u4n"]
 
+[ext_resource type="Texture2D" uid="uid://btmgh2km17a6y" path="res://assets/images/fishfallbackground.png" id="1_cu0al"]
+[ext_resource type="Script" uid="uid://cse8aa1twrnly" path="res://scripts/credits.gd" id="1_yrcfj"]
+[ext_resource type="FontFile" uid="uid://f53co51skguy" path="res://assets/other/Squiggle-Script-Regular.ttf" id="2_iiqlc"]
+[ext_resource type="Theme" uid="uid://b6qm3xmejuplv" path="res://assets/other/default.tres" id="3_b2mra"]
+[ext_resource type="Script" uid="uid://tuug817hine5" path="res://scripts/back_button.gd" id="5_44wmd"]
+
 [node name="Node2D" type="Node2D" unique_id=266896388]
+script = ExtResource("1_yrcfj")
+
+[node name="background" type="TextureRect" parent="." unique_id=266231406]
+offset_right = 1920.0
+offset_bottom = 1080.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_cu0al")
+
+[node name="Label" type="Label" parent="." unique_id=301136302]
+offset_right = 1154.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_iiqlc")
+theme_override_font_sizes/font_size = 68
+text = "Credits"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1702441825]
+offset_top = 69.0
+offset_right = 1154.0
+offset_bottom = 353.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_iiqlc")
+theme_override_font_sizes/font_size = 38
+text = "This game is fully made, including art by Smallz. Check out my github @smallzdev, or my portfolio (smallz.dev) by clicking the button below.
+
+Also, I (smallz) even made the font which is called 'Squiggle Script'. To check the licence info so you can use it yourself, click the button below.
+
+Now go and enjoy fishin!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="githubButton" type="Button" parent="." unique_id=2052272367]
+offset_left = 124.0
+offset_top = 484.0
+offset_right = 346.0
+offset_bottom = 542.0
+theme = ExtResource("3_b2mra")
+text = "Github"
+
+[node name="portfolioButton" type="Button" parent="." unique_id=1853984439]
+offset_left = 464.0
+offset_top = 484.0
+offset_right = 686.0
+offset_bottom = 542.0
+theme = ExtResource("3_b2mra")
+text = "smallz.dev"
+
+[node name="fontButton" type="Button" parent="." unique_id=1447017114]
+offset_left = 806.0
+offset_top = 484.0
+offset_right = 1028.0
+offset_bottom = 542.0
+theme = ExtResource("3_b2mra")
+text = "Font"
+
+[node name="backButton" type="Button" parent="." unique_id=2010009736]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 141.0
+offset_bottom = 68.0
+theme = ExtResource("3_b2mra")
+text = "Back"
+script = ExtResource("5_44wmd")
+
+[connection signal="pressed" from="githubButton" to="." method="_on_github_button_pressed"]
+[connection signal="pressed" from="portfolioButton" to="." method="_on_portfolio_button_pressed"]
+[connection signal="pressed" from="fontButton" to="." method="_on_font_button_pressed"]
+[connection signal="pressed" from="backButton" to="backButton" method="_on_pressed"]

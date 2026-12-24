@@ -10,10 +10,15 @@ config_version=5
 
 [application]
 
-config/name="fish fall"
+config/name="FishFall"
+config/description="Fishfall is a fun fishing game made by @Smallzdev (on github) :D"
 run/main_scene="uid://cu05lklagfbpj"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://cgojipmpx7wjp"
 
 [display]
 
