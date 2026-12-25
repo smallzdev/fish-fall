@@ -5,9 +5,11 @@
 [ext_resource type="Theme" uid="uid://b6qm3xmejuplv" path="res://assets/other/default.tres" id="2_cnsl8"]
 [ext_resource type="Script" uid="uid://tuug817hine5" path="res://scripts/back_button.gd" id="3_jrelu"]
 [ext_resource type="FontFile" uid="uid://f53co51skguy" path="res://assets/other/Squiggle-Script-Regular.ttf" id="5_ofu2t"]
-[ext_resource type="Texture2D" uid="uid://cexfaeab80oqc" path="res://assets/fishes/goldfish-radioactive.png" id="6_5swvr"]
+[ext_resource type="Texture2D" uid="uid://u3tlclkebg5t" path="res://assets/fishingRods/1 (1).png" id="6_2xg65"]
+[ext_resource type="Texture2D" uid="uid://cexfaeab80oqc" path="res://assets/fishes/radioactive/goldfish-radioactive.png" id="6_5swvr"]
 [ext_resource type="Texture2D" uid="uid://bwuckjmb57d4q" path="res://assets/images/rarity backgrounds/common.png" id="6_iwt2b"]
 [ext_resource type="Texture2D" uid="uid://b2wucbrb434a4" path="res://assets/images/rarity backgrounds/1.png" id="7_lpe2v"]
+[ext_resource type="Texture2D" uid="uid://c5h2x81qi2mfw" path="res://assets/images/x.png" id="9_lpe2v"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_imvie"]
 border_width_left = 2
@@ -225,6 +227,7 @@ text = "Inventory"
 horizontal_alignment = 1
 
 [node name="fishPannel" type="Panel" parent="." unique_id=661250526]
+visible = false
 offset_left = 33.0
 offset_top = 46.0
 offset_right = 1119.0
@@ -243,7 +246,129 @@ theme_override_font_sizes/font_size = 68
 text = "Fishing..."
 horizontal_alignment = 1
 
+[node name="fishPannel2" type="Panel" parent="." unique_id=2014860231]
+offset_left = 33.0
+offset_top = 46.0
+offset_right = 1119.0
+offset_bottom = 592.0
+theme = SubResource("Theme_jrelu")
+
+[node name="pannelTitleLabel" type="Label" parent="fishPannel2" unique_id=54859136]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 1080.0
+offset_bottom = 73.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 68
+text = "Upgrades!"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="fishPannel2" unique_id=236778049]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 106.0
+offset_right = 319.0
+offset_bottom = 537.0
+
+[node name="VScrollBar" type="VBoxContainer" parent="fishPannel2/ScrollContainer" unique_id=1285914146]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="titleLabel" type="Label" parent="fishPannel2/ScrollContainer/VScrollBar" unique_id=764960104]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 32
+text = "Fishing Rods"
+horizontal_alignment = 1
+
+[node name="flimsy" type="Control" parent="fishPannel2/ScrollContainer/VScrollBar" unique_id=1100083616]
+custom_minimum_size = Vector2(100, 260)
+layout_mode = 2
+
+[node name="fishingRod" type="TextureButton" parent="fishPannel2/ScrollContainer/VScrollBar/flimsy" unique_id=1717040546]
+layout_mode = 0
+offset_left = 57.000008
+offset_top = 81.00001
+offset_right = 313.0
+offset_bottom = 337.0
+scale = Vector2(0.8, 0.8)
+texture_normal = ExtResource("6_2xg65")
+
+[node name="fishingRodTitle" type="Label" parent="fishPannel2/ScrollContainer/VScrollBar/flimsy" unique_id=766462585]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 61.0
+offset_right = 304.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 20
+text = "Flimsy Fishing Rod"
+horizontal_alignment = 1
+
+[node name="fishingRodTitle2" type="Label" parent="fishPannel2/ScrollContainer/VScrollBar/flimsy" unique_id=1491289561]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 285.0
+offset_right = 304.0
+offset_bottom = 308.0
+theme_override_colors/font_color = Color(0, 0.8980392, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 20
+text = "[Equipped]"
+horizontal_alignment = 1
+
+[node name="flimsy2" type="Control" parent="fishPannel2/ScrollContainer/VScrollBar" unique_id=2124005387]
+custom_minimum_size = Vector2(100, 260)
+layout_mode = 2
+
+[node name="fishingRod" type="TextureButton" parent="fishPannel2/ScrollContainer/VScrollBar/flimsy2" unique_id=896273502]
+layout_mode = 0
+offset_left = 57.000008
+offset_top = 81.00001
+offset_right = 313.0
+offset_bottom = 337.0
+scale = Vector2(0.8, 0.8)
+texture_normal = ExtResource("6_2xg65")
+
+[node name="fishingRodTitle" type="Label" parent="fishPannel2/ScrollContainer/VScrollBar/flimsy2" unique_id=1687307118]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 61.0
+offset_right = 304.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 20
+text = "Flimsy Fishing Rod"
+horizontal_alignment = 1
+
+[node name="fishingRodTitle2" type="Label" parent="fishPannel2/ScrollContainer/VScrollBar/flimsy2" unique_id=419267791]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 285.0
+offset_right = 304.0
+offset_bottom = 308.0
+theme_override_colors/font_color = Color(0, 0.8980392, 0, 1)
+theme_override_fonts/font = ExtResource("5_ofu2t")
+theme_override_font_sizes/font_size = 20
+text = "[Equipped]"
+horizontal_alignment = 1
+
+[node name="closeUpgrades" type="TextureButton" parent="fishPannel2" unique_id=242441020]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 14.0
+offset_right = 273.0
+offset_bottom = 270.0
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("9_lpe2v")
+
 [node name="fishCaught" type="Panel" parent="." unique_id=577986279]
+visible = false
 offset_left = 226.0
 offset_top = 125.0
 offset_right = 910.0
@@ -276,16 +401,27 @@ animation = &"Radioactive"
 [node name="rarityLabel" type="Label" parent="fishCaught" unique_id=846927916]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 275.0
-offset_top = 318.0
-offset_right = 408.0
-offset_bottom = 376.0
+offset_left = 125.0
+offset_top = 316.0
+offset_right = 559.0
+offset_bottom = 374.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5_ofu2t")
 theme_override_font_sizes/font_size = 58
 text = "Error"
+horizontal_alignment = 1
+
+[node name="closeFishCaught" type="TextureButton" parent="fishCaught" unique_id=1816514182]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 14.0
+offset_right = 273.0
+offset_bottom = 270.0
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("9_lpe2v")
 
 [connection signal="pressed" from="backButton" to="backButton" method="_on_pressed"]
 [connection signal="pressed" from="fishButton" to="." method="_on_fish_button_pressed"]
 [connection signal="pressed" from="inventoryButton" to="." method="_on_fish_button_pressed"]
 [connection signal="pressed" from="upgradesButton" to="." method="_on_fish_button_pressed"]
+[connection signal="pressed" from="fishCaught/closeFishCaught" to="." method="_on_close_fish_caught_pressed"]

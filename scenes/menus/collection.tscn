@@ -4,9 +4,9 @@
 [ext_resource type="Theme" uid="uid://b6qm3xmejuplv" path="res://assets/other/default.tres" id="2_3fvga"]
 [ext_resource type="Script" uid="uid://tuug817hine5" path="res://scripts/back_button.gd" id="3_80sn1"]
 [ext_resource type="FontFile" uid="uid://f53co51skguy" path="res://assets/other/Squiggle-Script-Regular.ttf" id="4_80sn1"]
-[ext_resource type="Texture2D" uid="uid://1qlrjbj382u0" path="res://assets/fishes/tuna.png" id="5_eo6cb"]
+[ext_resource type="Texture2D" uid="uid://1qlrjbj382u0" path="res://assets/fishes/common/tuna.png" id="5_eo6cb"]
 [ext_resource type="Texture2D" uid="uid://bwuckjmb57d4q" path="res://assets/images/rarity backgrounds/common.png" id="5_hwpko"]
-[ext_resource type="Texture2D" uid="uid://miei8b8dw7oo" path="res://assets/fishes/goldfish.png" id="7_b8gx6"]
+[ext_resource type="Texture2D" uid="uid://miei8b8dw7oo" path="res://assets/fishes/uncommon/goldfish.png" id="7_b8gx6"]
 
 [node name="Node2D" type="Node2D" unique_id=1015633235]
 

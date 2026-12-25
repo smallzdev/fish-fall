@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://miei8b8dw7oo"
-path="res://.godot/imported/goldfish.png-98832e57c5bab348372655faee55ffd3.ctex"
+uid="uid://1qlrjbj382u0"
+path="res://.godot/imported/tuna.png-5542afb6c49db89acd28435918a3498c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/fishes/goldfish.png"
-dest_files=["res://.godot/imported/goldfish.png-98832e57c5bab348372655faee55ffd3.ctex"]
+source_file="res://assets/fishes/common/tuna.png"
+dest_files=["res://.godot/imported/tuna.png-5542afb6c49db89acd28435918a3498c.ctex"]
 
 [params]
 

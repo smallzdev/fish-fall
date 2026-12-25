@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1qlrjbj382u0"
-path="res://.godot/imported/tuna.png-6143ea7883f28194a790ae94efa91a2c.ctex"
+uid="uid://bg2ao3pjxwth0"
+path="res://.godot/imported/rainbow.png-a1f49c6df4756d5db5ed1360cdc18951.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/fishes/tuna.png"
-dest_files=["res://.godot/imported/tuna.png-6143ea7883f28194a790ae94efa91a2c.ctex"]
+source_file="res://assets/fishingRods/rainbow.png"
+dest_files=["res://.godot/imported/rainbow.png-a1f49c6df4756d5db5ed1360cdc18951.ctex"]
 
 [params]
 

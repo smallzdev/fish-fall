@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7x70jhabarg"
-path="res://.godot/imported/angelafish.png-59b1301ec465f72e8f2805fe7f28b2a2.ctex"
+uid="uid://c1pts567sdssh"
+path="res://.godot/imported/radioactive.png-48c27c93962962d9ca2ee9dc631c2199.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/fishes/angelafish.png"
-dest_files=["res://.godot/imported/angelafish.png-59b1301ec465f72e8f2805fe7f28b2a2.ctex"]
+source_file="res://assets/fishingRods/radioactive.png"
+dest_files=["res://.godot/imported/radioactive.png-48c27c93962962d9ca2ee9dc631c2199.ctex"]
 
 [params]
 
